@@ -12,7 +12,7 @@ To switch games, hold **UP + DOWN + SELECT** for 1.5 seconds in any running game
 
 ## Quick Start (Pre-compiled Games)
 
-If your hardware is already wired up, you don't need to compile all 7 games yourself:
+If your hardware is already wired up, you don't need to compile the games yourself:
 
 1. Grab **[esp-gamedash-sd-games.zip](https://github.com/Abaymelethil/ESP-GameDash/releases/latest/download/esp-gamedash-sd-games.zip)** from the releases page.
 2. Unzip it directly to the root of a FAT32-formatted MicroSD card so the files sit in `/games/`.
@@ -69,10 +69,13 @@ SD Card Root
 └── games/
     ├── dino.bin
     ├── doom.bin
-    ├── flappy_bird.bin
+    ├── ebook reader.bin
+    ├── flappy bird.bin
+    ├── Formula One.bin
     ├── motoracer.bin
     ├── pacman.bin
     ├── snake.bin
+    ├── subway.bin
     └── tetris.bin
 ```
 
@@ -140,6 +143,12 @@ Source code and pre-compiled binaries are included for 7 titles:
 - **Moto Racer**: Top-down lane dodger with accelerating traffic.
 - **Dino**: The classic side-scrolling obstacle jump game.
 - **Snake**: Grid-based snake with food spawning and high score saving.
+
+Pre-compiled binaries are also included in `sd_card/games/` for 3 additional titles:
+
+- **Formula One** (`Formula One.bin`)
+- **Subway** (`subway.bin`)
+- **Ebook Reader** (`ebook reader.bin`)
 
 ---
 
