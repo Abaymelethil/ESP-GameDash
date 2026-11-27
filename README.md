@@ -158,7 +158,7 @@ Pre-compiled binaries are also included in `sd_card/games/` for 3 additional tit
 
 - **Formula One** (`Formula One.bin`)
 - **Subway** (`subway.bin`)
-- **Ebook Reader** (`ebook reader.bin`)
+- **Ebook Reader** (`ebook reader.bin`) — Password: `readbooks`
 
 ---
 
