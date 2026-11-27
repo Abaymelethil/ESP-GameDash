@@ -90,8 +90,18 @@ The launcher only needs to be flashed over USB once.
 3. Open `launcher/launcher.ino`. Keep `partitions.csv` in that same folder.
 4. Set the Arduino IDE board settings:
    - Board: **ESP32 Dev Module**
-   - Flash Size: **4MB**
-   - Partition Scheme: custom (Arduino IDE will pick up the local `partitions.csv`)
+   - CPU Frequency: **240MHz (WiFi/BT)**
+   - Core Debug Level: **None**
+   - Erase All Flash Before Sketch Upload: **Enabled**
+   - Events Run On: **Core 1**
+   - Flash Frequency: **80MHz**
+   - Flash Mode: **QIO**
+   - Flash Size: **4MB (32Mb)**
+   - JTAG Adapter: **Disabled**
+   - Arduino Runs On: **Core 1**
+   - Partition Scheme: **Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS)** (Arduino IDE will pick up the local `partitions.csv` in `launcher/` for the `factory` + `app0` layout)
+   - PSRAM: **Disabled**
+   - Upload Speed: **921600**
 5. Hit Upload.
 
 ---
